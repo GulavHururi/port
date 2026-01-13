@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AVIA</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Krona+One&family=Kulim+Park:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="aviaheader">
+      <a href="index.html">
+        <img src="images/logo.png" alt="Gulav Hururi logo" />
+      </a>
+      <section class="avianav">
+        <nav>
+          <ul>
+            <li><a href="#proces">Proces</a></li>
+            <li><a href="#prototype">Prototype</a></li>
+            <li><a href="#reflection">Reflectie</a></li>
+          </ul>
+        </nav>
+      </section>
+    </header>
+    <section class="avia">
+      <section class="aviamockup">
+        <video autoplay loop muted playsinline>
+          <source src="videos/aviamockup.mov" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </section>
+    </section>
+
+    <main class="home">
+      <h1 class="vintageh1">AVIA</h1>
+      <section class="glance">
+        <h2>AVIA, Jouw persoonlijke AI stylist</h2>
+        <p>Project in het kort</p>
+        <p>
+          Avia is een conceptuele multi-device fashion-ervaring die gebruikers
+          helpt inspiratie voor outfits te vinden op een toegankelijke en
+          efficiënte manier. Het platform stelt gebruikers in staat om een
+          gepersonaliseerd avatar te maken door een foto te uploaden, zodat ze
+          kunnen zien hoe outfits hen zouden staan zonder de kleding fysiek te
+          hoeven passen. Gebruikers kunnen hun geselecteerde outfits met één tik
+          reserveren en ontvangen een notificatie op hun smartphone met
+          ophaalinformatie. GPS-navigatie leidt hen naar de winkel, waar ze een
+          QR-code kunnen scannen om hun gereserveerde items op te halen. Daarna
+          kunnen gebruikers hun outfits delen met de community door een post te
+          maken, waardoor inspiratie en interactie op het platform wordt
+          gestimuleerd.
+        </p>
+        <div class="info">
+          <div>
+            <p>Mijn Rol</p>
+            <p>Conceptontwikkeling, UX Design, Visual Design</p>
+          </div>
+          <div>
+            <p>TIjdlijn</p>
+            <p>Oktober 2025</p>
+          </div>
+          <div>
+            <p>Tools</p>
+            <p>Figma, Miro</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="aviaproces">
+        <h2 id="proces" class="aviaprocesh2">PROCES</h2>
+        <div>
+          <p>
+            Het concept voor Avia is ontstaan uit onderzoek naar bestaande
+            platforms die mensen gebruiken om inspiratie voor outfits te vinden.
+            Hoewel deze platforms visuele ideeën bieden, ontbreekt vaak de
+            directe koppeling naar actie. Het doel van dit project was een
+            platform te verkennen waar gebruikers niet alleen inspiratie konden
+            opdoen, maar ook outfits met één klik konden reserveren.
+          </p>
+          <p>
+            Het ontwerpproces begon met het maken van wireframes, die
+            gestructureerd en gevisualiseerd werden in een sitemap-achtige flow
+            om duidelijk te laten zien hoe schermen en interacties met elkaar
+            verbonden zijn.
+          </p>
+          <p>
+            Op basis van feedback werden meerdere schermen en interacties
+            verfijnd. Zo werd bijvoorbeeld een feedbackscherm toegevoegd om te
+            bevestigen wanneer een item succesvol aan de garderobe van de
+            gebruiker was toegevoegd, inclusief een directe knop die de
+            gebruiker naar die sectie begeleidt. Deze iteraties verbeterden de
+            duidelijkheid, gebruiksvriendelijkheid en het vertrouwen van de
+            gebruiker tijdens de hele ervaring.
+          </p>
+          <img src="images/aviaproces.jpg" alt="wireframes" />
+        </div>
+      </section>
+
+      <section class="aviaprototype">
+        <h2 id="prototype">PROTOTYPE</h2>
+        <div>
+          <p>
+            Na het afronden van mijn onderzoek begon ik met het ontwerpen van de
+            schermen voor het Avia-concept. Tijdens het verkennen van andere
+            fashion- en kledingwebsites viel het me op dat veel platforms
+            rustige layouts gebruiken, zachte kleurpaletten hanteren en de
+            meeste aandacht geven aan de kledingitems zelf.
+          </p>
+          <p>
+            Ik wilde datzelfde gevoel toepassen in mijn eigen ontwerp. Daarom
+            koos ik voor een minimalistische visuele stijl met subtiele kleuren
+            en veel witruimte, zodat de outfits de hoofdrol blijven spelen en de
+            interface niet afleidt.
+          </p>
+          <img src="images/aviaprototype.jpg" alt="prototype" />
+        </div>
+        <h4>UI Stack</h4>
+        <p class="uitext">
+          Ik heb loading, empty en errorstates ontworpen om een consistente en
+          betrouwbare gebruikerservaring te garanderen. Deze schermen geven
+          duidelijke feedback, begeleiden de gebruiker in uitzonderlijke
+          situaties en helpen het vertrouwen in de interface te behouden, zelfs
+          wanneer content niet beschikbaar is of er een fout optreedt.
+        </p>
+        <div class="ui-stack">
+          <div>
+            <img src="images/aviablank.png" alt="blankstate" />
+            <p>Blank State</p>
+          </div>
+          <div>
+            <img src="images/aviaerror.png" alt="erorstate" />
+            <p>Error State</p>
+          </div>
+          <div>
+            <img src="images/avialoading.png" alt="loadingstate" />
+            <p>Loading State</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="aviareflection">
+        <h2 id="reflection">REFLECTIE</h2>
+        <div>
+          <p>
+            Als ik terugkijk, realiseer ik me dat ik tijdens het ontwerpproces
+            niet strikt met een grid-systeem heb gewerkt. Als ik dit concept
+            verder zou ontwikkelen, zou het implementeren van een grid-systeem
+            een belangrijke verbetering zijn om de algehele visuele structuur te
+            versterken.
+          </p>
+          <p>
+            Daarnaast had ik, met meer tijd, graag de communityfunctie verder
+            ontwikkeld. Het zou bijvoorbeeld interessant zijn als gebruikers
+            precies kunnen zien waar een outfit uit een post vandaan komt,
+            waardoor het delen van outfits informatiever en interactiever wordt.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <section>
+        <nav>
+          <ul>
+            <!--Alles in deze lijst moet je goed linken!!-->
+            <li><p>Werk</p></li>
+            <li><a href="avia.html">AVIA</a></li>
+            <li><a href="vintagevault.html">Vintage Vault</a></li>
+            <li><a href="public-city-jazz.html">Public City Jazz</a></li>
+            <li><a href="boekenzoeker.html">Boekenzoeker</a></li>
+          </ul>
+        </nav>
+      </section>
+
+      <section>
+        <nav>
+          <ul>
+            <!--Alles in deze lijst moet je goed linken!!-->
+            <li><p id="contact">Contact</p></li>
+            <li><a href="#info">LinkedIn</a></li>
+            <li><a href="#work">Email</a></li>
+            <li><a href="#about">CV</a></li>
+          </ul>
+        </nav>
+      </section>
+    </footer>
+  </body>
+</html>
